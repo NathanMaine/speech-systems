@@ -6,6 +6,24 @@ Each project below is its own repository with its own runbook. This page is the 
 
 ---
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- Scripts and manifest files parse.
+
+**Not checked**
+
+- Nothing was run.
+<!-- current-status:end -->
+
 ## Why these three
 
 Speech-AI has three distinct engineering disciplines that rarely share a codebase:
