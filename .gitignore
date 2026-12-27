@@ -1,3 +1,17 @@
 .DS_Store
 .env
 *.log
+
+# Added by repo audit
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+.claude/settings.local.json
